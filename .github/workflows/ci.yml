@@ -93,7 +93,7 @@ jobs:
       # The workflow is code too, and a typo in it fails at the worst moment: on push,
       # after review. actionlint also runs shellcheck over every `run:` block.
       - name: Lint this workflow
-        uses: raven-actions/actionlint@3d39aea434753780c3b3d4a1a31c854b4dbf49d7 # v2
+        uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816 # v2
 
       # shellcheck-py is a dev dependency; no apt package is needed.
       - name: Lint the shell scripts
